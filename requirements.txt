@@ -1,0 +1,6 @@
+pyemvue==0.15.1
+python-dotenv==1.0.1
+PyYAML==6.0.2
+win10toast==0.9; platform_system == "Windows"
+requests==2.32.3
+paho-mqtt==1.6.1

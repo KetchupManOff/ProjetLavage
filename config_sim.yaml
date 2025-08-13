@@ -1,0 +1,14 @@
+# Configuration simulation (aucune requête cloud)
+device_gid: 0
+device_channel: 1
+poll_interval_seconds: 2
+idle_watt_threshold: 5
+idle_stable_duration_seconds: 30
+minimum_runtime_seconds: 10
+notification:
+  mode: print
+  webhook_url: ""
+  toast_app_id: "ProjetLavage"
+logging:
+  level: DEBUG
+simulate: true
